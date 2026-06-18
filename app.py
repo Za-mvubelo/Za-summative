@@ -60,7 +60,7 @@ def register():
         full_name = request.form.get("full_name").strip()
         email = request.form.get("email").strip()
         phone = request.form.get("phone").strip()
-        bio = request.form.get("bio").strp()
+        bio = request.form.get("bio").strip()
 
         error = validate_user_form(full_name, email, phone, bio)
 
